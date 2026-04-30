@@ -1,5 +1,7 @@
 # Apex code coverage: Cursor prompt and remediation workflow
 
+**Public repo:** [github.com/charles-ensley/apex-coverage-cursor-playbook](https://github.com/charles-ensley/apex-coverage-cursor-playbook) (fork or republish if you need your own org).
+
 Use **Cursor** or **Claude Code** (with Salesforce-oriented skills such as `sf-testing` and `sf-apex` where installed) plus **Salesforce CLI v2** (`sf`) to raise Apex coverage toward deploy-safe levels.
 
 This document is **tooling and process guidance only**; it is not legal or commercial advice. Review test and production changes in your own SDLC.

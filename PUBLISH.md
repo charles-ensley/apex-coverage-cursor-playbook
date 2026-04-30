@@ -2,14 +2,24 @@
 
 This directory is a **standalone documentation bundle**. It is not coupled to any private Salesforce project.
 
+**Example public copy (share this URL):** [github.com/charles-ensley/apex-coverage-cursor-playbook](https://github.com/charles-ensley/apex-coverage-cursor-playbook)
+
+## Monorepo note (tech-ido-demo)
+
+If this folder still lives inside **tech-ido-demo**, do **not** run `git init` here (you would nest a second repository inside the monorepo). Instead, copy this folder to a temp path and publish from there:
+
+```bash
+cp -R share/apex-coverage-cursor-playbook /tmp/apex-coverage-cursor-playbook
+cd /tmp/apex-coverage-cursor-playbook
+# then follow Option A or B below (git init, commit, push)
+```
+
+---
+
 ## Option A — GitHub CLI (`gh`)
 
 1. Install [GitHub CLI](https://cli.github.com/) and run `gh auth login` if needed.
-2. Open a terminal **in this folder** (the folder that contains `README.md`).
-
-   If you are inside the **tech-ido-demo** monorepo, that is:
-
-   `tech-ido-demo/share/apex-coverage-cursor-playbook/`
+2. Open a terminal **in this folder** (the folder that contains `README.md`), after copying out of a monorepo if needed (see above).
 
 3. Run:
 
@@ -17,12 +27,13 @@ This directory is a **standalone documentation bundle**. It is not coupled to an
 git init
 git add README.md LICENSE PUBLISH.md
 git commit -m "Initial commit: Apex coverage Cursor playbook"
+git branch -M main
 gh repo create YOUR_ORG/apex-coverage-cursor-playbook --public --source=. --remote=origin --push
 ```
 
 Replace `YOUR_ORG/apex-coverage-cursor-playbook` with your user or org and desired repo name.
 
-3. Share the repo URL, e.g. `https://github.com/YOUR_ORG/apex-coverage-cursor-playbook`
+4. Share the repo URL, for example `https://github.com/YOUR_ORG/apex-coverage-cursor-playbook`
 
 ## Option B — github.com UI
 
